@@ -7,6 +7,7 @@ bzcat command options:
     Messages pertaining to I/O errors and
     other critical events will not be 
     suppressed.
+![](https://github.com/Aishwaryachikorde1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20q.PNG)
 
 -v:--verbose
     verbose mode--show the compression ratio for
