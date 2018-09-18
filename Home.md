@@ -36,3 +36,4 @@ bzcat command options:
    for GNU gzip compatibility.In particular,--fast
    doesn't make things significantly faster.And--
    best merely selects the default behaviour.
+![](https://github.com/Aishwaryachikorde1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%201.PNG)
