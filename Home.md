@@ -26,6 +26,7 @@ bzcat command options:
     To show the license information of bzcat,the "-L"
     option will show version and license information about the "bzcat"
     application.
+![](https://github.com/Aishwaryachikorde1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20L.PNG)
 
 -1:(or--fast)to-9(or--best)
    set the block size to 100 k,200 k..900 k when
