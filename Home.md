@@ -15,7 +15,7 @@ bzcat command options:
     verbosity level,spewing out lots of information
     which is primarily of interest for diagnostic
     purpose.
-
+![](https://github.com/Aishwaryachikorde1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20v.PNG)
 -h:--help
     print a help message and exit.
 
