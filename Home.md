@@ -18,6 +18,7 @@ bzcat command options:
 ![](https://github.com/Aishwaryachikorde1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20v.PNG)
 -h:--help
     print a help message and exit.
+![](https://github.com/Aishwaryachikorde1/Unix-and-Shell-Programming-16CS33/blob/master/bzcat%20h.PNG)
 
 -L:--license -V--version
     Display the software version,license
